@@ -1,6 +1,3 @@
-Of course! Here is a comprehensive and professionally written `README.md` file for a Custom CRM with AI insights.
-
----
 
 # **AegisAI CRM**
 
@@ -189,4 +186,4 @@ For support, feature requests, or bug reports, please:
 
 ---
 
-**Built with ❤️ by Your Development Team**
+**Built by Khaled Rahnama**
